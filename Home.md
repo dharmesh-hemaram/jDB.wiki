@@ -1,1 +1,1 @@
-Welcome to the xDB wiki!
+Welcome to the [xDB](xDB) wiki!
