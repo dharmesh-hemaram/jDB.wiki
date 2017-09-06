@@ -1,1 +1,1 @@
-[xDB](xDBIntro) is used to communicate with IndexedDB efficiently. [xDB](xDBIntro) have set of predefined function which helps developers ease in writing object oriented code for storing, manipulating and retrieving data in indexedDB.
+[xDB](xDB Intro) is used to communicate with IndexedDB efficiently. [xDB](xDB Intro) have set of predefined function which helps developers ease in writing object oriented code for storing, manipulating and retrieving data in indexedDB.
