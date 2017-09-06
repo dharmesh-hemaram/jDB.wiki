@@ -1,0 +1,1 @@
+xDB is used to communicate with [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) efficiently. xDB have set of predefined function which helps developers ease in writing object oriented code for storing, manipulating and retrieving data in indexedDB.
