@@ -1,5 +1,5 @@
-# What is xDB?
-* xDB is wrapper for indexedDB.
+# What is jDB?
+* jDB is wrapper for indexedDB.
 * Its is used to access and manipulate indexedDB object oriented.
 * IndexedDB consist of 
   * [IDBDatabase](https://developer.mozilla.org/en-US/docs/Web/API/IDBDatabase)
@@ -8,7 +8,7 @@
   * [IDBCursor](https://developer.mozilla.org/en-US/docs/Web/API/IDBCursor)
   * [IDBTransaction](https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction)
 
-# What can xDB do?
+# What can jDB do?
 
 
 # How to use?
